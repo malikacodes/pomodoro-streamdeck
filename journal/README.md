@@ -21,3 +21,4 @@ second.
 | 12 | 2026-10-17 | [The key that knew too much](12-the-key-that-knew-too-much.md) |
 | 13 | 2026-10-17 | [A year of squares a second](13-a-year-of-squares-a-second.md) |
 | 14 | 2026-10-17 | [A color nobody read](14-a-color-nobody-read.md) |
+| 15 | 2026-11-04 | [A countdown of its own](15-a-countdown-of-its-own.md) |
